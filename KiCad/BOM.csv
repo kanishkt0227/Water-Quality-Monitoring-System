@@ -1,0 +1,76 @@
+﻿Assembly,References or interface,Qty per unit,Manufacturer,Part number or specification,Value or function,Footprint,Notes
+Fit,BZ1,1,Same Sky,CMI-1275-05TH,CMI-1275-05TH,Buzzer_Beeper:Buzzer_12x9.5RM7.6,"5 V active, 30 mA maximum at rated voltage. 7.6 mm pitch."
+Fit,"C1, C2, C28, C29, C30",5,Samsung Electro-Mechanics,CL21B105KOFNNNE,1u/16V,Capacitor_SMD:C_0805_2012Metric,
+Fit,"C11, C12, C18, C19",4,Samsung Electro-Mechanics,CL32A476KPJNNNE,47u/10V,Capacitor_SMD:C_1210_3225Metric,
+Fit,C13,1,Samsung Electro-Mechanics,CL21B682KBCNNNC,6.8n/50V,Capacitor_SMD:C_0805_2012Metric,
+Fit,C14,1,Murata,GRM2165C1H390JA01D,39p/50V,Capacitor_SMD:C_0805_2012Metric,
+Fit,C27,1,Panasonic,EEU-FR1A221,220u/10V,Capacitor_THT:CP_Radial_D6.3mm_P2.50mm,"Fitted hold-up capacitor. Check inrush, ESR and startup."
+Fit,"C3, C4, C5, C10, C15, C16, C17, C20, C21, C22, C23, C24, C25, C26, C31, C32, C33, C34",18,Samsung Electro-Mechanics,CL21B104KBCNNNC,100n/50V,Capacitor_SMD:C_0805_2012Metric,
+Fit,C6,1,Samsung Electro-Mechanics,CL21A475KOQNNNE,4.7u/16V,Capacitor_SMD:C_0805_2012Metric,
+Fit,C7,1,Panasonic,EEU-FR1H470,47u/50V,Capacitor_THT:CP_Radial_D6.3mm_P2.50mm,
+Fit,"C8, C9",2,Samsung Electro-Mechanics,CL32B225KCJSNNE,2.2u/100V,Capacitor_SMD:C_1210_3225Metric,
+Fit,D1,1,Texas Instruments,TPD1E10B06DYAR,TPD1E10B06,Diode_SMD:D_SOD-523,
+Fit,"D2, D3",2,Nexperia,"PESD5V0S1UL,315",PESD5V0,Diode_SMD:D_SOD-882,
+Fit,"D4, D6",2,Diodes Inc.,B560C-13-F,B560C-13-F,Diode_SMD:D_SMC,
+Fit,D5,1,Littelfuse,SMBJ24A,SMBJ24A,Diode_SMD:D_SMB,
+Fit,D7,1,Diodes Inc.,SS14-13-F,SS14,Diode_SMD:D_SMA,
+Fit,F1,1,Littelfuse,0467002.NR,2A,Fuse:Fuse_1206_3216Metric,
+Fit,F2,1,Littelfuse,0467001.NR,1A,Fuse:Fuse_1206_3216Metric,
+Fit,J1,1,GCT,USB4105-GF-A,USB4105-GF-A,Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal,
+Fit,J2,1,Same Sky,PJ-102AH,PJ-102AH,Connector_BarrelJack:BarrelJack_CUI_PJ-102AH_Horizontal,
+Fit,J3,1,JST,B2P-VH(LF)(SN),B2P-VH(LF)(SN),Connector_JST:JST_VH_B2P-VH_1x02_P3.96mm_Vertical,
+Fit,"J4, J6, J8, JP2",4,Würth Elektronik,61300311121,SEN0161-V2 / SEN0189 / DS18B20 / SENSOR PWR,Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical,"Adapter harness, 1 GND 2 VSENS 3 conditioned AO 1 GND 2 3V3 3 DQ. Confirm wire functions before connection. Shunt 1-2 normal. 2-3 external 5 V only. Never bridge all three."
+Fit,J5,1,JST,B3B-XH-A(LF)(SN),TDS 3V3,Connector_JST:JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical,"Keyed J5. 1 GND, 2 3V3, 3 AO. Use XHP-3 housing, verify mating contacts."
+Fit,J7,1,Würth Elektronik,61300411121,SSD1306,Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical,1 GND 2 3V3 3 SCL 4 SDA. Map by signal to DFR0486.
+Fit,"J9, JP1",2,Würth Elektronik,61300211121,EXT 5V / RUN,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,"Optional regulated supply, 1 +5 V, 2 common ground 2.54 mm shunt fitted for normal operation. Remove before programming."
+Fit,L1,1,Coilcraft,XAL1010-822MED,8.2uH,Inductor_SMD:L_Coilcraft_XAL1010-XXX,
+Fit,Q1,1,Nexperia,"MMBT3904,215",MMBT3904,Package_TO_SOT_SMD:SOT-23,
+Fit,R1,1,Yageo,RC0805FR-07150KL,150K 1%,Resistor_SMD:R_0805_2012Metric,
+Fit,R10,1,Yageo,RC0805FR-0753K6L,53K6 1%,Resistor_SMD:R_0805_2012Metric,
+Fit,R11,1,Yageo,RC0805FR-0710K2L,10K2 1%,Resistor_SMD:R_0805_2012Metric,
+Fit,"R12, R24",2,Yageo,RC0805FR-0713KL,13K 1%,Resistor_SMD:R_0805_2012Metric,
+Fit,R13,1,Yageo,RT0805BRD0726K7L,26K7 0.1%,Resistor_SMD:R_0805_2012Metric,
+Fit,"R14, R34",2,Yageo,RT0805BRD0710KL,10K 0.1%,Resistor_SMD:R_0805_2012Metric,
+Fit,"R15, R17",2,Yageo,RT0805BRD0712K1L,12K1 0.1%,Resistor_SMD:R_0805_2012Metric,
+Fit,"R16, R18",2,Yageo,RT0805BRD071KL,1K 0.1%,Resistor_SMD:R_0805_2012Metric,
+Fit,R19,1,Yageo,RC0805FR-0744K2L,44K2 1%,Resistor_SMD:R_0805_2012Metric,
+Fit,R2,1,Yageo,RC0805FR-07750KL,750K 1%,Resistor_SMD:R_0805_2012Metric,
+Fit,R20,1,Yageo,RC0805FR-073K32L,3K32 1%,Resistor_SMD:R_0805_2012Metric,
+Fit,R22,1,Yageo,RC0805FR-071KL,1K 1%,Resistor_SMD:R_0805_2012Metric,
+Fit,"R26, R27",2,Yageo,RC0805FR-072K7L,2K7 1%,Resistor_SMD:R_0805_2012Metric,Check combined OLED pull-up resistance.
+Fit,R28,1,Yageo,RC0805FR-07680RL,680R 1%,Resistor_SMD:R_0805_2012Metric,
+Fit,"R3, R21, R25, R32, R36, R42, R44",7,Yageo,RC0805FR-0710KL,10K 1%,Resistor_SMD:R_0805_2012Metric,
+Fit,R30,1,Yageo,RC0805FR-073K3L,3K3 1%,Resistor_SMD:R_0805_2012Metric,
+Fit,R31,1,Yageo,RC0805FR-0715KL,15K 1%,Resistor_SMD:R_0805_2012Metric,
+Fit,R33,1,Yageo,RT0805BRD0715K8L,15K8 0.1%,Resistor_SMD:R_0805_2012Metric,
+Fit,R35,1,Yageo,RC0805FR-07680KL,680K 1%,Resistor_SMD:R_0805_2012Metric,Positive feedback from mux status
+Fit,R38,1,Vishay,AC05000002208JAC00,2R2 5W,Resistor_THT:R_Axial_DIN0918_L18.0mm_D9.0mm_P25.40mm_Horizontal,"5% pulse resistor. Check pulse curve, mounting clearance and heat."
+Fit,"R39, R40",2,Yageo,RT0805BRD07100RL,100R 0.1%,Resistor_SMD:R_0805_2012Metric,
+Fit,"R41, R43",2,Yageo,RC0805FR-0733KL,33K 1%,Resistor_SMD:R_0805_2012Metric,
+Fit,"R5, R29, R37",3,Yageo,RC0805FR-07100KL,100K 1%,Resistor_SMD:R_0805_2012Metric,
+Fit,R6,1,Yageo,RC0805FR-0788K7L,88K7 1%,Resistor_SMD:R_0805_2012Metric,USB main path current limit
+Fit,R7,1,Yageo,RC0805FR-07523KL,523K 1%,Resistor_SMD:R_0805_2012Metric,
+Fit,R8,1,Yageo,RC0805FR-0784K5L,84K5 1%,Resistor_SMD:R_0805_2012Metric,
+Fit,R9,1,Yageo,RC0805FR-07162KL,162K 1%,Resistor_SMD:R_0805_2012Metric,
+Fit,U1,1,Texas Instruments,TUSB320LAIRWBR,TUSB320LAIRWBR,WQ:RWB0012A,
+Fit,U11,1,Texas Instruments,TMUX1511PWR,TMUX1511PWR,Package_SO:TSSOP-14_4.4x5mm_P0.65mm,
+Fit,U2,1,Texas Instruments,TLV75533PDBVR,TLV75533PDBVR,Package_TO_SOT_SMD:SOT-23-5,
+Fit,U3,1,Texas Instruments,SN74LVC1G02DBVR,SN74LVC1G02DBVR,Package_TO_SOT_SMD:SOT-23-5,
+Fit,U4,1,Texas Instruments,TPS2557DRBR,TPS2557DRBR,WQ:DRB0008A,
+Fit,U5,1,Texas Instruments,TPS54360DDA,TPS54360DDA,Package_SO:SOIC-8-1EP_3.9x4.9mm_P1.27mm_EP2.95x4.9mm_Mask2.71x3.4mm,
+Fit,U6,1,Texas Instruments,TPS2121RUXT,TPS2121RUXT,WQ:RUX0012A,
+Fit,U7,1,Espressif,ESP32-C3-DevKitM-1,ESP32-C3-DevKitM-1,RF_Module:ESP32-C3-DevKitM-1,
+Fit,U8,1,Texas Instruments,LM66100DCKR,LM66100,Package_TO_SOT_SMD:SOT-363_SC-70-6,CE connected to output for reverse blocking
+Fit,"U9, U10",2,Texas Instruments,TPS3701DDCR,TPS3701DDCR,Package_TO_SOT_SMD:TSOT-23-6,
+DNP,R23,0,Yageo,RC0805FR-0710KL,10K 1%,Resistor_SMD:R_0805_2012Metric,Unfitted lower divider for TDS. Fit only with redesigned scaling.
+Copper,"TP1, TP2, TP3, TP4, TP5, TP6, TP7, TP8, TP9, TP10, TP11, TP12, TP13, TP14, TP15, TP16, TP17, TP18, TP19",0,PCB fabrication,PCB copper,GND / USB_IN / USB_5V / DC_IN / BUCK_5V / 5V_MAIN / ESP_5V / 3V3 / PH / TDS / TURB / VMON / DQ / AUX / VSENS / U8_ST,TestPoint:TestPoint_Pad_D1.5mm,GND USB_IN USB_5V DC_IN BUCK_5V 5V_MAIN ESP_5V 3V3 PH TDS TURB VMON DQ AUX VSENS U8_ST
+Accessory,J4,1,DFRobot,SEN0161-V2,pH board and electrode,Off board,0 to 3 V conditioned AO. Use a harness matched by signal.
+Accessory,J5,1,DFRobot,SEN0244,TDS board and probe,Off board,J5 supply 3V3. 0 to 2.3 V AO. Do not substitute a 5 V output.
+Accessory,J6,1,DFRobot,SEN0189,Turbidity board and probe,Off board,Select analog output. Keep the probe top dry.
+Accessory,J7,1,DFRobot,DFR0486,0.96 inch SSD1306 OLED,Off board,Carrier 1/2 GND/3V3 to module 2/1. SCL and SDA go to 3/4.
+Accessory,J8,1,DFRobot,DFR0198,Waterproof 1-Wire probe,Off board,DS18B20 powered at 3.3 V. Check cable pin order.
+Accessory,"JP1, JP2",2,Samtec,SNT-100-BK-G,2.54 mm shunt,Off board,Normal run fits JP1 and bridges JP2 pins 1-2.
+Optional,J4 cable,0,DFRobot,DFR0504,Optional isolated analog interface,Off board,For interference tests only. Feed MCU side 5.0 +/- 0.1 V. Allow settling and recalibrate.
+Accessory,J4-J8,5,Custom,Build to pin map,Module harnesses,Off board,"Map by signal, not wire color. J5 uses XHP-3. Others use 2.54 mm female ends."
+Supply,J2,1,User supplied,"19 or 19.5 V DC, centre positive",Existing isolated adapter,Off board,1 A minimum design assumption. Verify actual plug and current limit.
+Supply,J1,1,User supplied,"5 V, 1.5 A or 3 A CC advertisement",USB-C supply,Off board,Use a compatible C-to-C cable. Default USB power is deliberately excluded.

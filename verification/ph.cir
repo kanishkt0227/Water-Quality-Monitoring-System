@@ -1,0 +1,25 @@
+* Rev D pH model - compare source loading with a finite-impedance buffer model
+Vph src 0 PULSE(0 3 1m 100n 100n 8m 20m)
+R1 src nominal 3.32k
+R2 nominal 0 10k
+C1 nominal 0 100n
+Rs src a 1k
+R3 a loaded 3.32k
+R4 loaded 0 10k
+C2 loaded 0 100n
+* Assumed input 1 Megohm, output 10 ohm, ideal unity gain
+Rs2 src b 1k
+Rin b 0 1Meg
+Ebuf drive 0 b 0 1
+Rout drive c 10
+R5 c buffered 3.32k
+R6 buffered 0 10k
+C3 buffered 0 100n
+.tran 0 6m 0 2u
+.options plotwinsize=0
+.save V(nominal) V(loaded) V(buffered)
+.meas tran v_nom FIND V(nominal) AT=6m
+.meas tran v_load FIND V(loaded) AT=6m
+.meas tran v_buf FIND V(buffered) AT=6m
+.end
+

@@ -1,0 +1,8 @@
+﻿Synthetic trace,Received,Largest separation s,Resets,Invalid shown valid,Rule
+clean,86400,1,0,0,Accept
+86 isolated,86314,2,0,0,Accept
+87 isolated,86313,2,0,0,Reject
+two together,86398,3,0,0,Accept
+three together,86397,4,0,0,Reject
+reset,86400,1,1,0,Reject
+invalid marked good,86400,1,0,1,Reject

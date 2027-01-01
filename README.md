@@ -1,8 +1,22 @@
 # Portable water quality monitor
 
-An ESP32-C3 reads pH, total dissolved solids (TDS), turbidity and temperature. The design study covers sensor loading, filter response and switching from a DC adapter to USB-C backup. The figures below describe circuit models and simulation results. Field accuracy requires calibrated probes and physical tests.
+**Revision E · Week 4 evaluation · Production release on hold**
 
-[KiCad project](KiCad/) · [Parts list](KiCad/BOM.csv) · [Assembly notes](KiCad/Assembly-notes.md) · [pH comparison circuit](verification/ph.cir)
+The ESP32-C3 design reads pH, estimated TDS, turbidity and temperature. It includes an OLED, an alarm, a 19/19.5 V adapter input and USB-C backup. This is a schematic and simulation study. PCB layout, physical validation and production qualification are pending. These measurements cannot certify drinking water.
+
+## Start here
+
+- [Week 4 product evaluation and production readiness assessment](reports/Week-4-Evaluation.pdf) · [Word DOC](reports/Week-4-Evaluation.doc) · [DOCX](reports/Week-4-Evaluation.docx)
+- [Nine-sheet schematic PDF](Water-Quality-Schematics-Rev-E.pdf) · [KiCad 10 project](KiCad/) · [BOM](KiCad/BOM.csv) · [wiring and restrictions](KiCad/Assembly-notes.md)
+- [42-test register](verification/week4/Week-4-Test-Register.csv) · [LTspice reproduction guide and evidence](verification/week4/) · [electrical checks](verification/rev-e/)
+
+Download the complete KiCad folder and open **Water Quality Monitoring System.kicad_pro**. Keep the local library tables and WQ.pretty directory together. The earlier [Revision D schematic](Water-Quality-Schematics-Rev-D.pdf) is retained for comparison.
+
+## What changed in Revision E
+
+U6 selects the source at TP20. U12 regulates the main supply at TP6. The saved eight voltage checks were inside 4.75–5.25 V, but the five recorded peak currents all exceeded the project's 0.90 A fallback budget. The archived reduced-load run reached 1.039 A. Do not attach J3 loads during fallback qualification.
+
+In Week 4, a deliberately current-limited simulation held the load above 4.75 V through 4 ms but crossed below that threshold at **6.189 ms**. The 0.875 A limit is an experimental assumption, not a component setting. A separate pH sweep exceeded the nominal error allowance at 350 Ω source resistance. See [long-run data](verification/week4/transfer-summary.csv) and [pH sweep](verification/week4/J4.csv). All 42 physical tests remain open.
 
 ## Why the pH input impedance matters
 

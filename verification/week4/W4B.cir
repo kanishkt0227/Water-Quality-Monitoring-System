@@ -1,0 +1,46 @@
+Week 4 W4B / sensitivity only
+Vusb source 0 4.75
+Blim source BUS I=if(time>1.6m+gap,limit(V(source,BUS)/.1,0,lim),0)
+Vinit PRE 0 4.65
+Spre PRE BUS ctl 0 ss
+.model ss SW(Ron=.001 Roff=1G Vt=.5)
+Vc0 ctl 0 PWL(0 1 1.59999m 1 1.6m 0)
+Cout BUS 0 47.1u
+C27 BUS 0 656u Rser=.065
+.param gap=100u lim=.875
+.tran 0 4m 0 .1u
+.save I(Vusb)
+.meas tran end_low MIN V(MAIN) FROM=3.8m TO=4m
+.meas tran end_high MAX V(MAIN) FROM=3.8m TO=4m
+.meas tran low MIN V(MAIN) FROM=1.6m TO=4m
+.meas tran high MAX V(MAIN) FROM=1.6m TO=4m
+.meas tran raw_min MIN V(BUS) FROM=1.6m TO=4m
+.meas tran current_max MAX -I(Vusb) FROM=1.6m TO=4m
+.meas tran final_current AVG -I(Vusb) FROM=3.8m TO=4m
+.meas tran recovered AVG V(BUS) FROM=3.8m TO=4m
+.meas tran initial AVG V(MAIN) FROM=1.5m TO=1.6m
+* ADI LTC3113 example, retargeted to 4.897 V
+.lib LTC3113.sub
+XU12 RT 0 0 SA 0 MP1 SB MAIN MP2 BUS MP3 BUS FB VC LTC3113
+L2 SA SB 2.2u Rser=18m
+R45 RT 0 90.9k
+R46 MAIN FB 845k
+R47 FB 0 118k
+R48 FB Z 49.9k
+C35 Z VC 680p
+C36 FB VC 12p
+R49 MAIN FF 6.49k
+C37 FF FB 47p
+C38 MAIN 0 23.5u Rser=.01
+C39 MAIN 0 23.5u Rser=.01
+C40 MAIN 0 23.5u Rser=.01
+C41 MAIN 0 23.5u Rser=.01
+C28 MAIN 0 1u
+R31 MAIN VMON 15000
+R32 VMON 0 10000
+C26 VMON 0 100n
+Rload MAIN 0 5.55556
+.save V(MAIN) V(BUS) I(L2)
+.options method=gear reltol=.003 threads=1
+.end
+

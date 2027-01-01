@@ -1,0 +1,7 @@
+*.kicad_prl
+*.lck
+*.raw
+*.db
+*-backups/
+~$*
+D01-recheck.csv

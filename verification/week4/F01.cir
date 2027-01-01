@@ -1,0 +1,25 @@
+* Week 3 F01 / Revision D / TP9-TP12, no MCU loading
+R20 PH PH_AO 3320
+V1 PH_AO 0 {3*level}
+R21 PH 0 10000
+C21 PH 0 100n
+R22 TDS TDS_AO 1000
+V2 TDS_AO 0 {2.3*level}
+C22 TDS 0 100n
+R24 TURB TURB_AO 13000
+V3 TURB_AO 0 {4.5*level}
+R25 TURB 0 10000
+C23 TURB 0 100n
+R31 VMON 5V_MAIN 15000
+V4 5V_MAIN 0 {5*level}
+R32 VMON 0 10000
+C26 VMON 0 100n
+.temp 27
+.options plotwinsize=0 numdgt=12
+.step param level list 0 .25 .5 .75 1
+.tran 0 1m 0 10u
+.meas tran val_PH FIND V(PH) AT=1m
+.meas tran val_TDS FIND V(TDS) AT=1m
+.meas tran val_TURB FIND V(TURB) AT=1m
+.meas tran val_VMON FIND V(VMON) AT=1m
+.end

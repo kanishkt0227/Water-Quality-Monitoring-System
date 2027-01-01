@@ -1,0 +1,28 @@
+ERC report (2027-01-01T16:49:15, Encoding UTF8)
+Report includes: Errors, Warnings
+
+***** Sheet /
+
+***** Sheet /02  Dual input power/
+
+***** Sheet /03  Controller and supply monitor/
+
+***** Sheet /04  Analog sensor inputs/
+
+***** Sheet /05  Temperature probe/
+
+***** Sheet /06  Display and alarm/
+
+***** Sheet /02  Dual input power/07  Voltage supervision/
+
+***** Sheet /03  Controller and supply monitor/08  ADC disconnect/
+
+***** Sheet /02  Dual input power/09  Regulated output/
+
+ ** ERC messages: 0  Errors 0  Warnings 0
+
+ ** Ignored checks:
+    - Global label only appears once in the schematic
+    - Four connection points are joined together
+    - SPICE model issue
+    - Assigned footprint doesn't match footprint filters

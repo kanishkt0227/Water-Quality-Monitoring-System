@@ -1,0 +1,45 @@
+LTspice 26.2.1 for Windows
+J4.cir
+Start Time: Fri Jan  1 16:39:21 2027
+
+.step rs=0.001
+solver = Normal
+Maximum thread count: 8
+tnom = 27
+temp = 27
+method = trap
+Direct Newton iteration succeeded in finding operating point.
+
+.step rs=100
+Direct Newton iteration succeeded in finding operating point.
+
+.step rs=250
+Direct Newton iteration succeeded in finding operating point.
+
+.step rs=330
+Direct Newton iteration succeeded in finding operating point.
+
+.step rs=350
+Direct Newton iteration succeeded in finding operating point.
+
+.step rs=470
+Direct Newton iteration succeeded in finding operating point.
+
+.step rs=1000
+Direct Newton iteration succeeded in finding operating point.
+
+Files loaded:
+J4.cir
+
+
+Measurement: pin
+  step	V(PH)	at
+     1	2.2522521019	0.0009
+     2	2.23546934128	0.0009
+     3	2.21075892448	0.0009
+     4	2.19780230522	0.0009
+     5	2.19458675385	0.0009
+     6	2.17548942566	0.0009
+     7	2.09497213364	0.0009
+
+Total elapsed time: 0.463 seconds.

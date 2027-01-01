@@ -1,10 +1,10 @@
-﻿Assembly,References or interface,Qty per unit,Manufacturer,Part number or specification,Value or function,Footprint,Notes
+Assembly,References or interface,Qty per unit,Manufacturer,Part number or specification,Value or function,Footprint,Notes
 Fit,BZ1,1,Same Sky,CMI-1275-05TH,CMI-1275-05TH,Buzzer_Beeper:Buzzer_12x9.5RM7.6,"5 V active, 30 mA maximum at rated voltage. 7.6 mm pitch."
 Fit,"C1, C2, C28, C29, C30",5,Samsung Electro-Mechanics,CL21B105KOFNNNE,1u/16V,Capacitor_SMD:C_0805_2012Metric,
 Fit,"C11, C12, C18, C19",4,Samsung Electro-Mechanics,CL32A476KPJNNNE,47u/10V,Capacitor_SMD:C_1210_3225Metric,
 Fit,C13,1,Samsung Electro-Mechanics,CL21B682KBCNNNC,6.8n/50V,Capacitor_SMD:C_0805_2012Metric,
 Fit,C14,1,Murata,GRM2165C1H390JA01D,39p/50V,Capacitor_SMD:C_0805_2012Metric,
-Fit,C27,1,Panasonic,EEU-FR1A221,220u/10V,Capacitor_THT:CP_Radial_D6.3mm_P2.50mm,"Fitted hold-up capacitor. Check inrush, ESR and startup."
+Fit,C27,1,Panasonic,EEU-FR1A821,820u/10V,Capacitor_THT:CP_Radial_D10.0mm_P5.00mm,"Fitted hold-up capacitor. Check inrush, ESR and startup."
 Fit,"C3, C4, C5, C10, C15, C16, C17, C20, C21, C22, C23, C24, C25, C26, C31, C32, C33, C34",18,Samsung Electro-Mechanics,CL21B104KBCNNNC,100n/50V,Capacitor_SMD:C_0805_2012Metric,
 Fit,C6,1,Samsung Electro-Mechanics,CL21A475KOQNNNE,4.7u/16V,Capacitor_SMD:C_0805_2012Metric,
 Fit,C7,1,Panasonic,EEU-FR1H470,47u/50V,Capacitor_THT:CP_Radial_D6.3mm_P2.50mm,
@@ -74,3 +74,18 @@ Optional,J4 cable,0,DFRobot,DFR0504,Optional isolated analog interface,Off board
 Accessory,J4-J8,5,Custom,Build to pin map,Module harnesses,Off board,"Map by signal, not wire color. J5 uses XHP-3. Others use 2.54 mm female ends."
 Supply,J2,1,User supplied,"19 or 19.5 V DC, centre positive",Existing isolated adapter,Off board,1 A minimum design assumption. Verify actual plug and current limit.
 Supply,J1,1,User supplied,"5 V, 1.5 A or 3 A CC advertisement",USB-C supply,Off board,Use a compatible C-to-C cable. Default USB power is deliberately excluded.
+Fit,U12,1,Analog Devices,LTC3113EDHD#PBF,LTC3113EDHD#PBF,Package_DFN_QFN:DFN-16-1EP_4x5mm_P0.5mm_EP2.44x4.34mm,
+Copper,TP20,0,PCB fabrication,PCB copper,MUX_BUS,TestPoint:TestPoint_Pad_D1.5mm,MUX_BUS
+Fit,L2,1,Coilcraft,XAL6030-222MEC,2.2uH,Inductor_SMD:L_Coilcraft_XAL6030-XXX,18 milliohm total path model including copper
+Fit,C38,1,Samsung,CL32A476KPJNNNE,47u,Capacitor_SMD:C_1210_3225Metric,
+Fit,C39,1,Samsung,CL32A476KPJNNNE,47u,Capacitor_SMD:C_1210_3225Metric,
+Fit,C40,1,Samsung,CL32A476KPJNNNE,47u,Capacitor_SMD:C_1210_3225Metric,
+Fit,C41,1,Samsung,CL32A476KPJNNNE,47u,Capacitor_SMD:C_1210_3225Metric,
+Fit,R45,1,Yageo,RC0805FR-0790K9L,90K9,Resistor_SMD:R_0805_2012Metric,
+Fit,R46,1,Yageo,RT0805BRD07845KL,845K,Resistor_SMD:R_0805_2012Metric,
+Fit,R47,1,Yageo,RT0805BRD07118KL,118K,Resistor_SMD:R_0805_2012Metric,
+Fit,R49,1,Yageo,RC0805FR-076K49L,6K49,Resistor_SMD:R_0805_2012Metric,
+Fit,C37,1,Murata,GRM21A5C1H470JA01D,47p,Capacitor_SMD:C_0805_2012Metric,
+Fit,R48,1,Yageo,RC0805FR-0749K9L,49K9,Resistor_SMD:R_0805_2012Metric,
+Fit,C35,1,Murata,GRM21A5C1H681JA01D,680p,Capacitor_SMD:C_0805_2012Metric,
+Fit,C36,1,Murata,GRM21A5C1H120JA01D,12p,Capacitor_SMD:C_0805_2012Metric,

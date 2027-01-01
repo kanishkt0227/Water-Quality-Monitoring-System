@@ -1,0 +1,24 @@
+LTspice 26.2.1 for Windows
+F02.cir
+Start Time: Wed Dec 30 18:59:03 2026
+Options:plotwinsize=0 numdgt=12
+solver = Normal
+Maximum thread count: 8
+tnom = 27
+temp = 27
+method = trap
+Direct Newton iteration succeeded in finding operating point.
+
+Files loaded:
+F02.cir
+
+t_ph: V(PH)=2.009009009009009 AT 0.00134833461979
+end_ph: V(PH)=2.02702702352 at 0.0052
+t_tds: V(TDS)=2.0516 AT 0.000661014502166
+end_tds: V(TDS)=2.07 at 0.0052
+t_turb: V(TURB)=1.745217391304348 AT 0.00280342203697
+end_turb: V(TURB)=1.76064407785 at 0.0052
+t_vmon: V(VMON)=1.784 AT 0.00296360188002
+end_vmon: V(VMON)=1.79961508882 at 0.0052
+
+Total elapsed time: 0.275 seconds.

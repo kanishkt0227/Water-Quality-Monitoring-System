@@ -1,0 +1,10 @@
+Week 4 / J4 source challenge at TP9 / 3 V source, no U11 or ADC load
+V1 PH_SRC 0 3
+Rsrc PH_SRC PH_AO {rs}
+R20 PH_AO PH 3320
+R21 PH 0 10000
+C21 PH 0 100n
+.step param rs list 0.001 100 250 330 350 470 1000
+.tran 0 1m
+.meas tran pin FIND V(PH) AT=0.9m
+.end
